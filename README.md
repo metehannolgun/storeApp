@@ -1,54 +1,24 @@
+# Store App
 
+E-commerce practice app with a cart drawer and product details.
 
----
-
-# StoreApp
-
-StoreApp is an e-commerce platform built with React, providing users with a seamless shopping experience. This app fetches products from a mock API and features an interactive cart, allowing users to add items and manage quantities dynamically.
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
 
 ## Features
 
-- **React-Based UI**: Utilizes React for an interactive user experience.
-- **Material UI Components**: Offers a modern, responsive design.
-- **Redux Toolkit**: Manages global state for cart and product data.
-- **API Integration**: Fetches products from a mock API with Axios.
-- **Quantity Management**: Users can adjust quantities in the cart.
+- Product list and detail pages
+- Basket with quantity handling
 
-## How It Works
+## Getting started
 
-1. **Product Display**: Products are displayed using Material UI cards, including images, descriptions, and prices.
-2. **Adding to Cart**: Users can add items to their cart and modify quantities directly from the product list.
-3. **Cart Management**: The cart updates dynamically, with quantity adjustments reflected in the total price.
+```bash
+git clone https://github.com/metehannolgun/storeApp.git
+cd storeApp
+cd e-ticaret-sitesi
+npm install
+npm run dev
+```
 
-## Technologies Used
+---
 
-- **React**: For building the interactive UI.
-- **Material UI**: For pre-styled components and responsive design.
-- **Redux Toolkit**: Manages state for product and cart data.
-- **Axios**: Fetches product data from a mock API.
-
-## Installation
-
-1. **Clone** the repository:
-   ```bash
-   git clone https://github.com/metehannolgun/storeApp.git
-   ```
-2. **Install dependencies**:
-   ```bash
-   cd storeApp
-   npm install
-   ```
-3. **Start the app**:
-   ```bash
-   npm start
-   ```
-
-## Future Improvements
-
-- **Filtering Options**: Add filters for product categories or price ranges.
-- **User Authentication**: Integrate login functionality.
-- **Persistent Cart**: Save cart data with local storage.
-
---- 
-
-You can paste this directly into your README file without losing formatting. Let me know if you need any adjustments!
+Built by [Metehan Olgun](https://github.com/metehannolgun)
